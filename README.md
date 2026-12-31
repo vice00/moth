@@ -40,7 +40,7 @@ Your settings stay the same.
 ## Good to know
 
 - When you open the lyrics screen, Moth sends the song title and artist to [LRCLIB](https://lrclib.net), a free lyrics site. You can turn lyrics off in the settings.
-- The bass control doesn't work on copy-protected songs.
+- Max bass is loud. Turn your volume down before you try it.
 - Moth is not made by or connected to SoundCloud.
 
 ## Bugs and ideas
