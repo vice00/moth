@@ -8,6 +8,17 @@ You need Chrome on a computer.
 
 ## Newest updates
 
+**1.18.3**
+- **Real visualizers:** Scope draws the actual sound wave, and Bars shows live bass to treble
+- **New settings window:** five clear sections, search, a bigger live preview, and a reset button with undo
+- **Smoother:** waveforms use less of your computer, most of all Dots and Dust
+- Five dark colors: wine, cocoa, pine, navy and plum
+- A see-through panel behind songs, so words stay readable over a busy picture
+- Bass and speed are in the settings too
+- When a song has no lyrics, a button looks it up on Genius
+- Fixed: dragging a custom color no longer glitches
+- Fixed: faster likes page, cleaner search bar and smoother volume slider
+
 **1.16.3**
 - Fixed: covers in your likes no longer flash when a new song starts
 - Smaller play and pause buttons on covers
@@ -57,7 +68,7 @@ Your settings stay the same.
 - Loads all your likes as a cover grid or a list, with search, sorting and a shuffle that covers every one
 - Synced lyrics for songs that have them
 - Bass and speed controls
-- 11 waveform styles that move with the music
+- 13 waveform styles, including two that draw the live sound
 - Pastel, black or custom colors, your own fonts, and image or GIF backgrounds
 - Custom profiles that other people with Moth can see
 - Tools for artists: song tracker, comments to answer, milestones, stat cards and saved descriptions
@@ -65,7 +76,7 @@ Your settings stay the same.
 
 ## Good to know
 
-- When you open the lyrics screen, Moth sends the song title and artist to [LRCLIB](https://lrclib.net), a free lyrics site. You can turn lyrics off in the settings.
+- When you open the lyrics screen, Moth sends the song title and artist to [LRCLIB](https://lrclib.net), a free lyrics site. You can turn lyrics off in the settings. The Genius button only opens a search there if you click it.
 - Max bass is loud. Turn your volume down before you try it.
 - Moth is not made by or connected to SoundCloud.
 
