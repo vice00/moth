@@ -8,6 +8,11 @@ You need Chrome on a computer.
 
 ## Newest updates
 
+**1.18.4**
+- **Bars goes static:** loud bass breaks the bars apart, and drum hits roll across them
+- Smoother color dragging on long pages
+- Fixed: the artist box in the sidebar is easy to read on light colors
+
 **1.18.3**
 - **Real visualizers:** Scope draws the actual sound wave, and Bars shows live bass to treble
 - **New settings window:** five clear sections, search, a bigger live preview, and a reset button with undo
