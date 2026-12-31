@@ -1,12 +1,22 @@
 # Moth for SoundCloud
 
-A free Chrome extension that makes SoundCloud look and work better. Made by Vice.
+A free browser extension that makes SoundCloud look and work better. Made by Vice.
 
 ## [Download Moth](https://github.com/vice00/moth/releases/latest/download/moth-by-vice.zip)
 
-You need Chrome on a computer.
+Works on a computer with Chrome or Brave. Edge, Opera and Vivaldi should work too, but they haven't been tested yet.
 
 ## Newest updates
+
+**1.19.7**
+- **Works in Brave**, with steps for Edge, Opera and Vivaldi below
+- **Truer colors over a picture:** your website color no longer turns almost black
+- Song pages let your picture show through the boxes on the right, with no dark patch over the details
+- The page behind lyrics and My songs stays still while they're open
+- Your lyrics are safer: the editor stays on your song if the next one starts, and tells you if a save fails
+- Fixed: lines went missing when you edited or timed lyrics
+- Fixed: Space works for timing even after you click somewhere else
+- Fixed: switching SoundCloud accounts could mix up saved likes
 
 **1.19.1**
 - **Add your own lyrics** when a song has none, or fix wrong ones
@@ -65,14 +75,19 @@ You need Chrome on a computer.
 
 1. Download the zip and unzip it. On Windows, right click it, then Extract All.
 2. Put the **moth** folder somewhere you won't delete it.
-3. Go to `chrome://extensions`
-4. Turn on **Developer mode** in the top right.
+3. Type your browser's address into the address bar and press Enter:
+   - Chrome: `chrome://extensions`
+   - Brave: `brave://extensions`
+   - Edge: `edge://extensions`
+   - Opera: `opera://extensions`
+   - Vivaldi: `vivaldi://extensions`
+4. Turn on **Developer mode**.
 5. Click **Load unpacked** and pick the **moth** folder.
 6. Refresh SoundCloud.
 
 If it says the manifest file is missing, open the folder you picked and choose the **moth** folder inside it.
 
-To change how it looks, click the puzzle icon in Chrome, then **Moth**.
+To change how it looks, click the puzzle icon at the top of your browser, then **Moth**.
 
 ## How to update it
 
