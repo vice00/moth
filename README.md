@@ -6,6 +6,20 @@ A free Chrome extension that makes SoundCloud look and work better. Made by Vice
 
 You need Chrome on a computer.
 
+## Newest updates
+
+**1.15.1**
+- **My songs, for artists:** see what each song gained, find your most loved songs, answer comments, track milestones, make stat cards to post, and save descriptions for your uploads
+- GIF backgrounds have three sizes: stretch, zoom or keep their shape
+- The Artist Studio and Latest Upload look right over your background
+
+**1.14.0**
+- Songs start faster
+- The waveform goes static when the bass gets loud
+- New settings menu with a live preview
+
+[See every update](https://github.com/vice00/moth/releases)
+
 ## How to add it
 
 1. Download the zip and unzip it. On Windows, right click it, then Extract All.
@@ -35,6 +49,7 @@ Your settings stay the same.
 - 11 waveform styles that move with the music
 - Pastel, black or custom colors, your own fonts, and image or GIF backgrounds
 - Custom profiles that other people with Moth can see
+- Tools for artists: song tracker, comments to answer, milestones, stat cards and saved descriptions
 - Hides reposts from people you pick, repeated songs, promo banners and spam comments
 
 ## Good to know
