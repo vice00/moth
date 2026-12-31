@@ -1,0 +1,48 @@
+# Moth for SoundCloud
+
+A free Chrome extension that makes SoundCloud look and work better. Made by Vice.
+
+## [Download Moth](https://github.com/vice00/moth/releases/latest/download/moth-by-vice.zip)
+
+You need Chrome on a computer.
+
+## How to add it
+
+1. Download the zip and unzip it. On Windows, right click it, then Extract All.
+2. Put the **moth** folder somewhere you won't delete it.
+3. Go to `chrome://extensions`
+4. Turn on **Developer mode** in the top right.
+5. Click **Load unpacked** and pick the **moth** folder.
+6. Refresh SoundCloud.
+
+If it says the manifest file is missing, open the folder you picked and choose the **moth** folder inside it.
+
+To change how it looks, click the puzzle icon in Chrome, then **Moth**.
+
+## How to update it
+
+1. Download the newest zip and unzip it.
+2. Copy everything inside the new **moth** folder into your old one and click Replace.
+3. Refresh SoundCloud. It reloads a second time by itself.
+
+Your settings stay the same.
+
+## What it does
+
+- Loads all your likes, with search, sorting and a shuffle that covers every one
+- Synced lyrics for songs that have them
+- Bass and speed controls
+- 11 waveform styles that move with the music
+- Pastel, black or custom colors, your own fonts, and image or GIF backgrounds
+- Custom profiles that other people with Moth can see
+- Hides reposts from people you pick, repeated songs, promo banners and spam comments
+
+## Good to know
+
+- When you open the lyrics screen, Moth sends the song title and artist to [LRCLIB](https://lrclib.net), a free lyrics site. You can turn lyrics off in the settings.
+- The bass control doesn't work on copy-protected songs.
+- Moth is not made by or connected to SoundCloud.
+
+## Bugs and ideas
+
+[Post them here](https://github.com/vice00/moth/issues) or message Vice on [Twitter](https://x.com/illprotectu), [Instagram](https://www.instagram.com/vice0__0/) or [SoundCloud](https://soundcloud.com/packrunnervice). Screenshots help a lot.
