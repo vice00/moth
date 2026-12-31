@@ -8,6 +8,13 @@ You need Chrome on a computer.
 
 ## Newest updates
 
+**1.19.1**
+- **Add your own lyrics** when a song has none, or fix wrong ones
+- **Tap along to time them**, so they follow the song
+- Artists: put your lyrics in your song's description and everyone with Moth sees them
+- Earlier and Later buttons for lyrics that are a little off
+- Slowed and sped up songs can use the original's timed lyrics
+
 **1.18.5**
 - Fixed: missing likes from one account no longer show up on another
 - Fixed: profile and description edits always save, even with two tabs open

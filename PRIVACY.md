@@ -10,7 +10,7 @@ These stay in your browser's extension storage:
 
 - **Your settings**, such as colors, waveform, font, bass and speed. If you use Chrome sync, Google may copy these to your other computers.
 - **A list of your liked songs** (titles, artists, links and similar public details), so Moth can search and shuffle them and show the names of songs that disappear. It is only stored on your computer.
-- **Pictures and fonts you add**, accounts whose reposts you hide, and lyrics you pick. These are only stored on your computer.
+- **Pictures and fonts you add**, accounts whose reposts you hide, and lyrics you pick, write or time. These are only stored on your computer.
 - **Counts for your own songs**, if you upload: plays, likes, reposts, comments and followers over time, comments waiting for a reply, milestones, and descriptions you save. They are only stored on your computer.
 
 Removing Moth from Chrome deletes what it saved on your computer.
