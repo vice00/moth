@@ -8,6 +8,10 @@ You need Chrome on a computer.
 
 ## Newest updates
 
+**1.16.3**
+- Fixed: covers in your likes no longer flash when a new song starts
+- Smaller play and pause buttons on covers
+
 **1.16.2**
 - **Cover grid for your likes:** switch between List and Grid
 - **Layout menu:** covers per row, spacing, round corners, names on hover, and a mix of big and small covers
