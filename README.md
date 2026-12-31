@@ -6,6 +6,11 @@ A free browser extension that makes SoundCloud look and work better. Made by Vic
 
 Works on a computer with Chrome or Brave. Edge, Opera and Vivaldi should work too, but they haven't been tested yet.
 
+| | |
+|---|---|
+| ![SoundCloud in black with a flowing waveform and the bass menu open](pictures/black.png) | ![SoundCloud in pink with a mirrored waveform](pictures/pink.png) |
+| ![Moth's settings with the waveform styles to pick from](pictures/settings.png) | ![The lyrics screen following a song](pictures/lyrics.png) |
+
 ## Newest updates
 
 **1.19.7**
