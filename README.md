@@ -8,6 +8,13 @@ You need Chrome on a computer.
 
 ## Newest updates
 
+**1.18.5**
+- Fixed: missing likes from one account no longer show up on another
+- Fixed: profile and description edits always save, even with two tabs open
+- Fixed: clicking two songs quickly plays the last one you clicked
+- Fixed: lyrics could load for the song before
+- Fixed: bass and speed stay off when Moth is off
+
 **1.18.4**
 - **Bars goes static:** loud bass breaks the bars apart, and drum hits roll across them
 - Smoother color dragging on long pages
