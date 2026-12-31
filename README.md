@@ -6,6 +6,8 @@ A free browser extension that makes SoundCloud look and work better. Made by Vic
 
 Works on a computer with Chrome or Brave. Edge, Opera and Vivaldi should work too, but they haven't been tested yet.
 
+**[Join the Discord](https://discord.gg/EEGp62z3St)** and tell us what you think. Feedback, bugs and ideas all help make Moth better.
+
 <p>
   <img src="pictures/black.png" width="49%" alt="SoundCloud in black with a flowing waveform and the bass menu open">
   <img src="pictures/pink.png" width="49%" alt="SoundCloud in pink with a mirrored waveform">
@@ -121,6 +123,6 @@ Your settings stay the same.
 - Max bass is loud. Turn your volume down before you try it.
 - Moth is not made by or connected to SoundCloud.
 
-## Bugs and ideas
+## Feedback, bugs and ideas
 
-[Post them here](https://github.com/vice00/moth/issues) or message Vice on [Twitter](https://x.com/illprotectu), [Instagram](https://www.instagram.com/vice0__0/) or [SoundCloud](https://soundcloud.com/packrunnervice). Screenshots help a lot.
+The best place for feedback is the [Discord](https://discord.gg/EEGp62z3St). You can also [post it here](https://github.com/vice00/moth/issues) or message Vice on [Twitter](https://x.com/illprotectu), [Instagram](https://www.instagram.com/vice0__0/) or [SoundCloud](https://soundcloud.com/packrunnervice). Screenshots help a lot.
