@@ -17,6 +17,9 @@ Works on a computer with Chrome or Brave. Edge, Opera and Vivaldi should work to
 
 ## Newest updates
 
+**1.19.8**
+- The Moth Discord is linked at the bottom of the settings, so you can send feedback and get help
+
 **1.19.7**
 - **Works in Brave**, with steps for Edge, Opera and Vivaldi below
 - **Truer colors over a picture:** your website color no longer turns almost black
