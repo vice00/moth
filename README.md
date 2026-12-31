@@ -8,6 +8,13 @@ You need Chrome on a computer.
 
 ## Newest updates
 
+**1.16.2**
+- **Cover grid for your likes:** switch between List and Grid
+- **Layout menu:** covers per row, spacing, round corners, names on hover, and a mix of big and small covers
+- Jump to any month or year in your likes
+- Search stays on screen while you scroll
+- Click the song that's playing to pause it
+
 **1.15.1**
 - **My songs, for artists:** see what each song gained, find your most loved songs, answer comments, track milestones, make stat cards to post, and save descriptions for your uploads
 - GIF backgrounds have three sizes: stretch, zoom or keep their shape
@@ -43,7 +50,7 @@ Your settings stay the same.
 
 ## What it does
 
-- Loads all your likes, with search, sorting and a shuffle that covers every one
+- Loads all your likes as a cover grid or a list, with search, sorting and a shuffle that covers every one
 - Synced lyrics for songs that have them
 - Bass and speed controls
 - 11 waveform styles that move with the music
