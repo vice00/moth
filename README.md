@@ -17,6 +17,10 @@ Works on a computer with Chrome or Brave. Edge, Opera and Vivaldi should work to
 
 ## Newest updates
 
+**1.20.0**
+- New people get a quick welcome screen to pick a color and a waveform. You can open it any time in Features
+- Moth tells you when a new version is out, with a download button and the steps to finish. You can turn this off in Features
+
 **1.19.8**
 - The Moth Discord is linked at the bottom of the settings, so you can send feedback and get help
 
