@@ -17,6 +17,14 @@ Works on a computer with Chrome or Brave. Edge, Opera and Vivaldi should work to
 
 ## Newest updates
 
+**1.20.1**
+- The Dots waveform uses far less memory on long pages
+- Fixed: timing lyrics again removed headings and blank lines
+- Fixed: lyrics and saved descriptions could be overwritten from another tab
+- Fixed: your background picture could disappear after turning Moth off and on
+- Fixed: arrow keys work on the bass and speed sliders
+- Fixed: closing the update notice closes it in every tab
+
 **1.20.0**
 - New people get a quick welcome screen to pick a color and a waveform. You can open it any time in Features
 - Moth tells you when a new version is out, with a download button and the steps to finish. You can turn this off in Features
