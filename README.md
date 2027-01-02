@@ -17,6 +17,12 @@ Works on a computer with Chrome or Brave. Edge, Opera and Vivaldi should work to
 
 ## Newest updates
 
+**1.22.0**
+- New full screen player with three looks: Poster, Stage and Record. Open it with the arrows button next to Lyrics
+- Change a song's pitch without changing its speed. Click 1.00x in the player
+- Search anyone's followers and following
+- Text is easier to read on dark custom colors
+
 **1.20.1**
 - The Dots waveform uses far less memory on long pages
 - Fixed: timing lyrics again removed headings and blank lines
