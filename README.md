@@ -17,6 +17,15 @@ Works on a computer with Chrome or Brave. Edge, Opera and Vivaldi should work to
 
 ## Newest updates
 
+**1.29.6**
+* The waveform's color and the white line stay together on song pages, at any speed
+* Firefox: Song cover works as a background, and Moth can take its color from the cover
+* Firefox: choosing your own picture or font works. It opens in a tab, so the window doesn't close on you
+* Import a playlist reads more kinds of lists, and asks you to check a match when it isn't sure
+* Import a playlist is safer: it won't leave out songs it hasn't looked for yet, and it stops if you turn Moth off
+* Mini player: covers load better when you skip fast, and it fits in smaller windows
+* Lots of smaller bugs in Classic, lyrics and settings
+
 **1.29.3**
 - Classic SoundCloud: one switch brings back the old look, with the dark top bar, white page, orange buttons and old waveform. Click the Moth icon, then Look. Your own look comes back when you turn it off
 - Classic hides Moth's extras, so it's just the old site. There's a second switch if you want to keep them
