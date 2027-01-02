@@ -17,6 +17,16 @@ Works on a computer with Chrome or Brave. Edge, Opera and Vivaldi should work to
 
 ## Newest updates
 
+**1.26.2**
+- Pick what's behind Poster, Stage and Record: the song's cover, your website color, black, or your own picture or GIF. It's at the top of the full screen player and in settings
+- Bass control with a live meter on Poster, Stage and Record
+- Lyrics in the full screen player glide into place, and the words light up one after another
+- Three dots fill up while you wait for the singing to start
+- Lyrics follow the song's exact spot, so they're better timed
+- The bass meter moves with loud songs instead of staying full
+- Moth shows a Refresh button when it updates while SoundCloud is open
+- Lots of smaller bug fixes
+
 **1.24.0**
 - Faster skipping: Moth keeps the next three songs ready, so skipping a few in a row waits less. You can turn this off in Features
 - Fine-tune your waveform with Brightness, Thickness, Height and Detail sliders
