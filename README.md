@@ -17,6 +17,13 @@ Works on a computer with Chrome or Brave. Edge, Opera and Vivaldi should work to
 
 ## Newest updates
 
+**1.24.0**
+- Faster skipping: Moth keeps the next three songs ready, so skipping a few in a row waits less. You can turn this off in Features
+- Fine-tune your waveform with Brightness, Thickness, Height and Detail sliders
+- Song list sizes: Compact, Normal or Large, or set the cover size, title size and spacing yourself
+- The song that's playing has a stripe next to it in your lists
+- Volume slider on Poster, Stage and Record, next to the heart
+
 **1.23.4**
 - Full screen player: the song and artist names on Poster are easy to read on bright covers now
 - Dark covers look the same as before
