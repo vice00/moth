@@ -17,6 +17,10 @@ Works on a computer with Chrome or Brave. Edge, Opera and Vivaldi should work to
 
 ## Newest updates
 
+**1.23.4**
+- Full screen player: the song and artist names on Poster are easy to read on bright covers now
+- Dark covers look the same as before
+
 **1.23.2**
 - Pick any waveform for Poster, Stage and Record. Click its name at the top of the full screen player, or use settings
 - Fixed: the Record screen could freeze until you refreshed
