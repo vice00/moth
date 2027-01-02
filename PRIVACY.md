@@ -1,6 +1,6 @@
 # Moth privacy policy
 
-Last updated: December 31, 2026
+Last updated: January 1, 2027
 
 Moth is a Chrome extension that changes how SoundCloud looks and works. Its maker, Vice, does not collect, receive or sell any of your data. Moth has no accounts, ads, analytics or server of its own.
 
@@ -17,9 +17,9 @@ Removing Moth from Chrome deletes what it saved on your computer.
 
 ## What Moth sends
 
-- **SoundCloud:** Moth asks SoundCloud for your public likes, your public songs with their counts and comments, and song waveforms while you use the site. If you use the search on a followers or following page, it asks for that public list too, and doesn't save it.
-- **LRCLIB (lrclib.net):** when you open the lyrics screen or the full screen player, Moth sends the song title and artist, or the words you type into the lyrics search, to find lyrics. It does not send your account or your likes. You can turn lyrics off in Moth's settings.
-- **GitHub (github.com):** if you installed Moth from the downloaded zip, it asks GitHub once a day for the newest version number, so it can tell you about updates. It sends nothing about you, but like any website, GitHub can see your IP address. You can turn this off in Moth's settings. Copies from a browser's store don't do this.
+- **SoundCloud:** Moth asks SoundCloud for your public likes, your public songs with their counts and comments, and song waveforms while you use the site. If you use the search on a followers or following page, it asks for that public list too, and doesn't save it. If you import a playlist, the song names you paste are used to search SoundCloud, and the playlist is saved to your SoundCloud account when you press the button. Moth doesn't keep the list.
+- **LRCLIB (lrclib.net):** when you open the lyrics screen, the full screen player or the mini player, Moth sends the song title and artist, or the words you type into the lyrics search, to find lyrics. It does not send your account or your likes. You can turn lyrics off in Moth's settings.
+- **GitHub (github.com):** if you installed Moth from the downloaded zip, it asks GitHub every few hours for the newest version number, so it can tell you about updates. It sends nothing about you, but like any website, GitHub can see your IP address. You can turn this off in Moth's settings. Copies from a browser's store don't do this.
 - **Picture sites:** if an artist has set up a custom Moth profile, your browser loads their picture from the site it is on, such as Giphy, Tenor, Imgur or Pinterest. Like any website, that site can see your IP address. You can turn custom profiles off in Moth's settings.
 
 Moth never reads your SoundCloud password or messages.

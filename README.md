@@ -17,6 +17,13 @@ Works on a computer with Chrome or Brave. Edge, Opera and Vivaldi should work to
 
 ## Newest updates
 
+**1.29.3**
+- Classic SoundCloud: one switch brings back the old look, with the dark top bar, white page, orange buttons and old waveform. Click the Moth icon, then Look. Your own look comes back when you turn it off
+- Classic hides Moth's extras, so it's just the old site. There's a second switch if you want to keep them
+- Mini player: a small window with the cover, waveform, lyrics and controls that stays on top while you use other tabs. It's the small window button in the player
+- Import a playlist: paste a song list or choose a file from Spotify, Apple Music or anywhere else, check the matches, and Moth makes the playlist on SoundCloud. Go to Library, then Playlists
+- Moth checks for new versions every few hours instead of once a day
+
 **1.26.2**
 - Pick what's behind Poster, Stage and Record: the song's cover, your website color, black, or your own picture or GIF. It's at the top of the full screen player and in settings
 - Bass control with a live meter on Poster, Stage and Record
