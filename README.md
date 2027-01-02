@@ -17,6 +17,15 @@ Works on a computer with Chrome or Brave. Edge, Opera and Vivaldi should work to
 
 ## Newest updates
 
+**1.29.11**
+* Import a playlist picks the right song more often, and asks you to check live, slowed, clean and explicit versions
+* Import a playlist reads copied lists better, and long ones don't freeze the page
+* Searching for a song yourself works as many times as you want, and Keep going doesn't lose the songs you picked
+* A slow save can't make the same playlist twice while it's still going
+* Mini player: covers come back after your internet drops
+* Lyrics timing stays right when you change it in two tabs
+* Smaller fixes in settings and fonts
+
 **1.29.6**
 * The waveform's color and the white line stay together on song pages, at any speed
 * Firefox: Song cover works as a background, and Moth can take its color from the cover
