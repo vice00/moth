@@ -17,6 +17,14 @@ Works on a computer with Chrome or Brave. Edge, Opera and Vivaldi should work to
 
 ## Newest updates
 
+**1.23.2**
+- Pick any waveform for Poster, Stage and Record. Click its name at the top of the full screen player, or use settings
+- Fixed: the Record screen could freeze until you refreshed
+- Pitch and bass change more smoothly
+- Your lyrics and saved descriptions are safer when SoundCloud is open in more than one tab
+- Songs with no cover don't show the last song's cover anymore
+- Lots of smaller bug fixes
+
 **1.22.0**
 - New full screen player with three looks: Poster, Stage and Record. Open it with the arrows button next to Lyrics
 - Change a song's pitch without changing its speed. Click 1.00x in the player
